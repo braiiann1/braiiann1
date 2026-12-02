@@ -34,18 +34,21 @@
 
 ## 🚀 Featured Projects
 
-| Project                                                                                         | What it is                                                              | Stack                   |
-| :---------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------- | :---------------------- |
-| **[S-MIPS Project](https://github.com/braiiann1/Proyecto-S-MIPS-2026-2027)**                    | 32-bit MIPS CPU: control unit, datapath, and test programs              | MIPS · Digital Logic    |
-| **[Numeric Survivors](https://github.com/braiiann1/Numeric-Survivors)**                         | *Survivors*-style game where numbers are the weapons                    | Godot · C#              |
-| **[Music Studio Appointments](https://github.com/braiiann1/Music-Studio-Appointment-Manager)** | Appointment and client management for a music studio                    | Python · CustomTkinter  |
+| Project                                                                                         | What it is                                                                                                             | Stack                      |
+| :---------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------- | :------------------------- |
+| **[S-MIPS Project](https://github.com/braiiann1/Proyecto-S-MIPS-2026-2027)**                    | Fully functional **32-bit MIPS CPU**: control unit, datapath, and test programs                                        | MIPS · Digital Logic       |
+| **[Numeric Survivors](https://github.com/braiiann1/Numeric-Survivors)**                         | *Survivors*-style game where numbers are the weapons                                                                   | Godot · C#                 |
+| **[Factory SVD](https://github.com/braiiann1/FactorySVD)**                                      | Analysis, diagnosis and optimization of Factorio factories with linear algebra (SVD), computed inside the game itself. | Lua · Python (math engine) |
+| **[Music Studio Appointments](https://github.com/braiiann1/Music-Studio-Appointment-Manager)** | Appointment and client management for a music studio                                                                   | Python · CustomTkinter     |
 
 ## 📊 Stats
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=braiiann1&show_icons=true&hide_border=true&theme=tokyonight&locale=en&rank_icon=github" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=braiiann1&layout=compact&hide_border=true&theme=tokyonight&locale=en&langs_count=8" alt="Top Languages" />
+<img width="700" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=braiiann1&theme=tokyonight" alt="GitHub Profile Summary" />
+
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=braiiann1&theme=tokyonight" alt="Top Languages by Repository" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=braiiann1&theme=tokyonight&utcOffset=-5" alt="Commits by Time of Day" />
 
 <img src="https://streak-stats.demolab.com?user=braiiann1&theme=tokyonight&hide_border=true&locale=en" alt="Contribution Streak" />
 
